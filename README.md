@@ -48,12 +48,11 @@
  <a href="mailto:zaag.malek1@gmail.com"><img alt="Email" src="https://img.shields.io/badge/-malek_zaag-c14438?style=flat&logo=Gmail&logoColor=white"></a>
 </p>
 -->
-<!--  
+
 ## 📊 Github Stats
  <div align="center">
     <img align="center" src="https://github-readme-stats.vercel.app/api?username=Malek-Zaag&count_private=true&show_icons=true" alt="Gift's LangStat" /> 
 <br/>
--->
  <!--  
 <p style="">
  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Malek-Zaag" alt="mk" />
@@ -75,10 +74,12 @@
 <img width="50" height="50" alt="golang" src="https://cdn.worldvectorlogo.com/logos/gopher.svg" />
 <img width="50" height="50" alt="bash" src="https://www.svgrepo.com/show/353478/bash-icon.svg" /> 
 <img width="50" height="50" alt="docker" src="https://www.svgrepo.com/show/331370/docker.svg" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Kubernetes_logo_without_workmark.svg/1200px-Kubernetes_logo_without_workmark.svg.png" alt="nestjs" width="50" height="50"/>
 <img src="https://www.svgrepo.com/show/448228/grafana.svg" alt="typescript" width="50" height="50"/> 
 <img src="https://www.svgrepo.com/show/354200/postgresql.svg" alt="typescript" width="50" height="50"/> 
 <img width="50" height="50" alt="mongodb" src="https://www.svgrepo.com/show/331488/mongodb.svg" />
 <img width="50" height="50" alt="mongodb" src="https://www.svgrepo.com/show/354447/terraform-icon.svg" />
+<img src="https://d33wubrfki0l68.cloudfront.net/e937e774cbbe23635999615ad5d7732decad182a/26072/logo-small.ede75a6b.svg" alt="nestjs" width="50" height="50"/> 
 <img src="https://www.svgrepo.com/show/452092/react.svg" alt="nestjs" width="50" height="50"/> 
 <img src="https://www.svgrepo.com/show/376350/spring.svg" alt="nestjs" width="50" height="50"/> 
 
@@ -91,6 +92,6 @@
 
 ## The Daily Quote
 
-<p>Great things are done by a series of small things brought together.</p>
+<p>Success is the sum of small efforts, repeated day in and day out.</p>
 
-<p>- Vincent van Gogh</p>
+<p>- Robert Collier</p>
