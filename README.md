@@ -75,7 +75,6 @@
 <img width="50" height="50" alt="golang" src="https://cdn.worldvectorlogo.com/logos/gopher.svg" />
 <img width="50" height="50" alt="bash" src="https://www.svgrepo.com/show/353478/bash-icon.svg" /> 
 <img width="50" height="50" alt="docker" src="https://www.svgrepo.com/show/331370/docker.svg" />
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Kubernetes_logo_without_workmark.svg/1200px-Kubernetes_logo_without_workmark.svg.png" alt="nestjs" width="50" height="50"/>
 <img src="https://www.svgrepo.com/show/448228/grafana.svg" alt="typescript" width="50" height="50"/> 
 <img src="https://www.svgrepo.com/show/354200/postgresql.svg" alt="typescript" width="50" height="50"/> 
 <img width="50" height="50" alt="mongodb" src="https://www.svgrepo.com/show/331488/mongodb.svg" />
