@@ -61,7 +61,10 @@
    -->
 </div>
 
+<!--
 ## 🔨 Languages and Tools
+ -->
+ <!--  
 
 <p align="left">
 <img width="50" height="50" src="https://www.svgrepo.com/show/448223/gcp.svg" alt="google-cloud"/>
@@ -83,12 +86,13 @@
 <img src="https://www.svgrepo.com/show/452092/react.svg" alt="nestjs" width="50" height="50"/> 
 <img src="https://www.svgrepo.com/show/376350/spring.svg" alt="nestjs" width="50" height="50"/> 
 
+
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Malek-Zaag&theme=github_dark)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Malek-Zaag&theme=github_dark)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Malek-Zaag&theme=github_dark)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Malek-Zaag&theme=github_dark)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Malek-Zaag&theme=github_dark&utcOffset=8)
-
+-->
 
 ## The Daily Quote
 
