@@ -61,34 +61,6 @@
    -->
 </div>
 
-## 🔨 Languages and Tools
-
-<p align="left">
-<img width="50" height="50" src="https://www.svgrepo.com/show/448223/gcp.svg" alt="google-cloud"/>
-<img width="50" height="50" alt="aws" src="https://www.svgrepo.com/show/61235/amazon.svg" /> 
-<img width="50" height="50" alt="azure" src="./icons/icons8-azure.svg" />
-<img src="https://www.svgrepo.com/show/349419/javascript.svg" alt="typescript" width="50" height="50"/> 
-<img src="https://www.svgrepo.com/show/349540/typescript.svg" alt="typescript" width="50" height="50"/> 
-<img src="https://www.svgrepo.com/show/452091/python.svg" alt="cplusplus" width="50" height="50"/> 
-<img width="50" height="50" alt="java" src="https://www.svgrepo.com/show/184143/java.svg" />
-<img width="50" height="50" alt="golang" src="https://cdn.worldvectorlogo.com/logos/gopher.svg" />
-<img width="50" height="50" alt="bash" src="https://www.svgrepo.com/show/353478/bash-icon.svg" /> 
-<img width="50" height="50" alt="docker" src="https://www.svgrepo.com/show/331370/docker.svg" />
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Kubernetes_logo_without_workmark.svg/1200px-Kubernetes_logo_without_workmark.svg.png" alt="nestjs" width="50" height="50"/>
-<img src="https://www.svgrepo.com/show/448228/grafana.svg" alt="typescript" width="50" height="50"/> 
-<img src="https://www.svgrepo.com/show/354200/postgresql.svg" alt="typescript" width="50" height="50"/> 
-<img width="50" height="50" alt="mongodb" src="https://www.svgrepo.com/show/331488/mongodb.svg" />
-<img width="50" height="50" alt="mongodb" src="https://www.svgrepo.com/show/354447/terraform-icon.svg" />
-<img src="https://d33wubrfki0l68.cloudfront.net/e937e774cbbe23635999615ad5d7732decad182a/26072/logo-small.ede75a6b.svg" alt="nestjs" width="50" height="50"/> 
-<img src="https://www.svgrepo.com/show/452092/react.svg" alt="nestjs" width="50" height="50"/> 
-<img src="https://www.svgrepo.com/show/376350/spring.svg" alt="nestjs" width="50" height="50"/> 
-
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Malek-Zaag&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Malek-Zaag&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Malek-Zaag&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Malek-Zaag&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Malek-Zaag&theme=github_dark&utcOffset=8)
-
 
 ## The Daily Quote
 
