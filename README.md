@@ -92,6 +92,6 @@
 
 ## The Daily Quote
 
-<p>Success is the sum of small efforts, repeated day in and day out.</p>
+<p>It always seems impossible until it's done.</p>
 
-<p>- Robert Collier</p>
+<p>- Nelson Mandela</p>
