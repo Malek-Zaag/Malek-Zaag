@@ -92,6 +92,6 @@
 
 ## The Daily Quote
 
-<p>Great things are done by a series of small things brought together.</p>
+<p>The secret of getting ahead is getting started.</p>
 
-<p>- Vincent van Gogh</p>
+<p>- Mark Twain</p>
