@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>Success is the sum of small efforts, repeated day in and day out.</p>
+<p>The secret of getting ahead is getting started.</p>
 
-<p>- Robert Collier</p>
+<p>- Mark Twain</p>
