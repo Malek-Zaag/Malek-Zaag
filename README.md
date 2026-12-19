@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>The secret of getting ahead is getting started.</p>
+<p>It always seems impossible until it's done.</p>
 
-<p>- Mark Twain</p>
+<p>- Nelson Mandela</p>
