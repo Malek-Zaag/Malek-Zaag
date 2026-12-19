@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>It always seems impossible until it's done.</p>
+<p>Great things are done by a series of small things brought together.</p>
 
-<p>- Nelson Mandela</p>
+<p>- Vincent van Gogh</p>
