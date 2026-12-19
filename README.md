@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>Success is the sum of small efforts, repeated day in and day out.</p>
+<p>The mind that turns ever outward Will have no end to craving. Only the mind turned inward Will find a still-point of peace.</p>
 
-<p>- Robert Collier</p>
+<p>- Ming-Dao Deng</p>
