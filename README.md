@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>Great things are done by a series of small things brought together.</p>
+<p>Success is the sum of small efforts, repeated day in and day out.</p>
 
-<p>- Vincent van Gogh</p>
+<p>- Robert Collier</p>
