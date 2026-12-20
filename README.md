@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>The mind that turns ever outward Will have no end to craving. Only the mind turned inward Will find a still-point of peace.</p>
+<p>He who has overcome his fears will truly be free.</p>
 
-<p>- Ming-Dao Deng</p>
+<p>- Aristotle</p>
