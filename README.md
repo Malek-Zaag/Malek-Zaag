@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>He who has overcome his fears will truly be free.</p>
+<p>It's only after you've stepped outside your comfort zone that you begin to change, grow, and transform.</p>
 
-<p>- Aristotle</p>
+<p>- Roy T. Bennett</p>
