@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>It's only after you've stepped outside your comfort zone that you begin to change, grow, and transform.</p>
+<p>The path is difficult to ensure worthiness. The lazy look elsewhere, The persevering find riches.</p>
 
-<p>- Roy T. Bennett</p>
+<p>- Ming-Dao Deng</p>
