@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>The path is difficult to ensure worthiness. The lazy look elsewhere, The persevering find riches.</p>
+<p>Life is and will ever remain an equation incapable of solution, but it contains certain known factors.</p>
 
-<p>- Ming-Dao Deng</p>
+<p>- Nikola Tesla</p>
