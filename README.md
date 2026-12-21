@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>Life is and will ever remain an equation incapable of solution, but it contains certain known factors.</p>
+<p>The art of being happy lies in the power of extracting happiness from common things.</p>
 
-<p>- Nikola Tesla</p>
+<p>- Henry Ward Beecher</p>
