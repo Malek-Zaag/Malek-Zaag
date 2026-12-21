@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>The art of being happy lies in the power of extracting happiness from common things.</p>
+<p>Success is within the reach of just about everyone.</p>
 
-<p>- Henry Ward Beecher</p>
+<p>- Lolly Daskal</p>
