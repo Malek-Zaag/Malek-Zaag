@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>Never argue with stupid people, they will drag you down to their level and then beat you with experience.</p>
+<p>Discontent is the first necessity of progress.</p>
 
-<p>- Mark Twain</p>
+<p>- Thomas Edison</p>
