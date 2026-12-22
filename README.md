@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>Others have seen what is and asked why. I have seen what could be and asked why not</p>
+<p>Never argue with stupid people, they will drag you down to their level and then beat you with experience.</p>
 
-<p>- Pablo Picasso</p>
+<p>- Mark Twain</p>
