@@ -51,6 +51,6 @@
 
 ## The Daily Quote
 
-<p>Success is within the reach of just about everyone.</p>
+<p>Others have seen what is and asked why. I have seen what could be and asked why not</p>
 
-<p>- Lolly Daskal</p>
+<p>- Pablo Picasso</p>
