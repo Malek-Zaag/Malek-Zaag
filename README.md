@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Realize deeply that the present moment is all you ever have.</p>
+<p>Your greatest asset is your earning ability. Your greatest resource is your time.</p>
 
-<p>- Eckhart Tolle</p>
+<p>- Brian Tracy</p>
