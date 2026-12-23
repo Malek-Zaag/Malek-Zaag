@@ -81,3 +81,9 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 <p align="center">
   <i>"Great infrastructure is invisible when it works, and invaluable when it doesn't."</i>
 </p>
+
+## The Daily Quote
+
+<p>Realize deeply that the present moment is all you ever have.</p>
+
+<p>- Eckhart Tolle</p>
