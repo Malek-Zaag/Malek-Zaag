@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Your greatest asset is your earning ability. Your greatest resource is your time.</p>
+<p>True knowledge exists in knowing that you know nothing.</p>
 
-<p>- Brian Tracy</p>
+<p>- Socrates</p>
