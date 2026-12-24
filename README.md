@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>True knowledge exists in knowing that you know nothing.</p>
+<p>Life is much more successfully looked at from a single window.</p>
 
-<p>- Socrates</p>
+<p>- F. Scott Fitzgerald</p>
