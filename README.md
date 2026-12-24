@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Life is much more successfully looked at from a single window.</p>
+<p>Creative endeavors are by their nature uncertain.</p>
 
-<p>- F. Scott Fitzgerald</p>
+<p>- Robert Greene</p>
