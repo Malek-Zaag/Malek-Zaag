@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Creative endeavors are by their nature uncertain.</p>
+<p>Our happiness depends on the habit of mind we cultivate.</p>
 
-<p>- Robert Greene</p>
+<p>- Norman Vincent Peale</p>
