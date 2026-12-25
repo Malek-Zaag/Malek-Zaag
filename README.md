@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Never waste a minute of your precious life thinking about people you don't like.</p>
+<p>As long as a human being worries about when he will die, and what he has that is his, all of his works are zero.</p>
 
-<p>- Celestine Chua</p>
+<p>- Kabir</p>
