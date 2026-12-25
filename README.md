@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>As long as a human being worries about when he will die, and what he has that is his, all of his works are zero.</p>
+<p>Listening well is as powerful as talking well, and is also as essential to true conversation.</p>
 
-<p>- Kabir</p>
+<p>- Chinese Proverb</p>
