@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Our happiness depends on the habit of mind we cultivate.</p>
+<p>Never waste a minute of your precious life thinking about people you don't like.</p>
 
-<p>- Norman Vincent Peale</p>
+<p>- Celestine Chua</p>
