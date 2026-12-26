@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Before you embark on a journey of revenge, dig two graves.</p>
+<p>Music is like creating an emotional painting. The sounds are the colors.</p>
 
-<p>- Confucius</p>
+<p>- Yanni</p>
