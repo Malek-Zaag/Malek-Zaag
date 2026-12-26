@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Every traveler has a home of his own, and he learns to appreciate it the more from his wandering.</p>
+<p>Before you embark on a journey of revenge, dig two graves.</p>
 
-<p>- Charles Dickens</p>
+<p>- Confucius</p>
