@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Music is like creating an emotional painting. The sounds are the colors.</p>
+<p>Remember to look up at the stars and not down at your feet.</p>
 
-<p>- Yanni</p>
+<p>- Stephen Hawking</p>
