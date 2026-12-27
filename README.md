@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>People seldom do what they believe in. They do what is convenient, then repent.</p>
+<p>Strategy is a commodity, execution is an art.</p>
 
-<p>- Bob Dylan</p>
+<p>- Peter Drucker</p>
