@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Remember to look up at the stars and not down at your feet.</p>
+<p>People seldom do what they believe in. They do what is convenient, then repent.</p>
 
-<p>- Stephen Hawking</p>
+<p>- Bob Dylan</p>
