@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Time goes from present to past.</p>
+<p>Everything begins with an idea.</p>
 
-<p>- Shunryu Suzuki</p>
+<p>- Earl Nightingale</p>
