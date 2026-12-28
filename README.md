@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Strategy is a commodity, execution is an art.</p>
+<p>Time goes from present to past.</p>
 
-<p>- Peter Drucker</p>
+<p>- Shunryu Suzuki</p>
