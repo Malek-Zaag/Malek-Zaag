@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Successful people tend to become more successful because they are always thinking about their successes.</p>
+<p>Nothing is really work unless you would rather be doing something else.</p>
 
-<p>- Brian Tracy</p>
+<p>- James Matthew Barrie</p>
