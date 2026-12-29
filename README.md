@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>It is important that we forgive ourselves for making mistakes. We need to learn from our errors and move on.</p>
+<p>Successful people tend to become more successful because they are always thinking about their successes.</p>
 
-<p>- Steve Maraboli</p>
+<p>- Brian Tracy</p>
