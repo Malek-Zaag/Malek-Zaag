@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Wishing to be friends is quick work, but friendship is a slow ripening fruit.</p>
+<p>Good, better, best. Never let it rest. 'Til your good is better and your better is best.</p>
 
-<p>- Aristotle</p>
+<p>- St. Jerome</p>
