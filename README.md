@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>Good, better, best. Never let it rest. 'Til your good is better and your better is best.</p>
+<p>So long as we are being remembered, we remain alive.</p>
 
-<p>- St. Jerome</p>
+<p>- Carlos Ruiz Zafon</p>
