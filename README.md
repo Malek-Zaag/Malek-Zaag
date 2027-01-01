@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>An inch of time is an inch of gold but you can't buy that inch of time with an inch of gold.</p>
+<p>Give a girl the right shoes, and she can conquer the world.</p>
 
-<p>- Chinese Proverb</p>
+<p>- Bette Midler</p>
