@@ -84,6 +84,6 @@ I'm always interested in connecting with engineers, cloud enthusiasts, and peopl
 
 ## The Daily Quote
 
-<p>You need to be doing fewer things for more effect instead of doing more things with side effects.</p>
+<p>You may delay, but time will not.</p>
 
-<p>- Gary Keller</p>
+<p>- Benjamin Franklin</p>
